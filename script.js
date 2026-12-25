@@ -48,8 +48,10 @@ const checkwinner = () => {
           // boxes.disabled = true;
           boxes.forEach((b) => {
             b.disabled = true;
+            return;
           });
-        } else {
+        }
+        if (pos1 == player2) {
           show.innerText = `Congratulation  Player 2(0) is Winner`;
           // console.log(`congratulation Player 2(0) is Winner`);
           // boxes.disabled = true;
@@ -57,6 +59,8 @@ const checkwinner = () => {
             b.disabled = true;
           });
           // return;
+        } else {
+          show.innerText = "DRAW";
         }
       }
     }
